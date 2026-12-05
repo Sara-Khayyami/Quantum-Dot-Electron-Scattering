@@ -64,6 +64,54 @@ On Linux or macOS, use `python3.12 -m venv .venv` and `source .venv/bin/activate
 
 For Windows compatibility, the current implementation explicitly converts integer inputs in the affected `treams` calls. Energies are in meV, angles in degrees, lengths in nm in the Python API, and effective masses are expressed relative to the electron mass.
 
+## Selected Research Results
+
+The following numerical results illustrate electron wave
+scattering, quantum transport, lattice-sum convergence,
+and parameter sensitivity in periodic quantum-dot arrays.
+
+### 3D Electron Scattering
+
+![3D electron scattering](figures/scattering_3d.png)
+
+Three-dimensional angular scattering pattern at an incident
+electron energy of 405 meV, using a finite angular momentum
+basis with lmax = 8. The radial magnitude is dimensionless,
+and absolute lobe heights depend on the basis cutoff.
+
+### Transmission and Reflection
+
+![Transmission and reflection](figures/article_scans.png)
+
+Numerical reconstruction of selected channel-resolved
+transmission and reflection results from our collaborative
+research in Physical Review B, for different lattice periods,
+incident energies, and incidence angles.
+
+### Real-Space Wavefunction
+
+![Real-space wavefunction](figures/local_field.png)
+
+Spatial visualization of the electron wave field within
+and around the semiconductor core-shell quantum dot.
+
+### Ewald Summation and Numerical Convergence
+
+![Ewald convergence](figures/thesis_shells.png)
+
+Comparison between direct lattice summation and the
+Kambe–Ewald reference for selected spherical harmonic
+orders. The magnitude and phase approach the reference
+with oscillatory convergence.
+
+### Parameter Sensitivity
+
+![Parameter sensitivity](figures/sensitivity.png)
+
+Sensitivity of total transmission and reflection to
+incidence angle, lattice period, shell size, and effective
+mass at an incident electron energy of 405 meV.
+
 ## Selected numerical benchmarks
 
 I reproduced the following numerical results locally on Windows using Python 3.12.10, NumPy 2.3.5, SciPy 1.16.3 and treams 0.4.7. Each row gives the total transmitted and reflected flux fractions summed over open diffraction channels.
